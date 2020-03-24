@@ -1,1 +1,1 @@
-Dado que las wikis que ofrece github para documentar el proyecto no permiten la creación de documentos con recursos como tab
+Dado que las wikis que ofrece github para documentar el proyecto no permiten la creación de documentos con recursos como tablas, se incluye el siguiente enlace para la consulta del [documento](https://docs.google.com/document/d/1ImmR_sYhv7f2UEGqeIJ51mIkW6ewNNqdMKLcTp9PSjw/edit?usp=sharing) en Google Drive.
