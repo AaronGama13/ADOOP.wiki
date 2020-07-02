@@ -1,1 +1,1 @@
-Para su comodidad, puede solicitar la revisión de un módulo específico al correo electrónico 
+Para su comodidad, puede solicitar la revisión de un módulo específico al correo electrónico aarongamasc@gmail.com.
